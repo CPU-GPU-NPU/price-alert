@@ -41,7 +41,7 @@ def send_alert(text):
         req = urllib.request.Request(
             f"https://ntfy.sh/{topic}",
             data=f"价格提醒：{text}".encode("utf-8"),
-            headers={"Title": "GOOGL/FLNC 价格提醒"},
+            headers={"Title": "GOOGL/FLNC Price Alert"},
         )
         try:
             urllib.request.urlopen(req, timeout=20)
